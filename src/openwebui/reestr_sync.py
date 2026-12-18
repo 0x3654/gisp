@@ -24,10 +24,10 @@ from html import unescape
 from pathlib import Path
 from typing import Any, Dict, List, Set, Tuple
 
-BASE_URL = f"http://api:{os.getenv('API_PORT', '8000')}/reestr"
+BASE_URL = f"http://api:{os.getenv('API_INTERNAL_PORT', '8000')}/reestr"
 SEMANTIC_URL = f"http://semantic:{os.getenv('SEMANTIC_PORT', '8010')}/semantic_normalize"
 SEMANTIC_BATCH_URL = f"http://semantic:{os.getenv('SEMANTIC_PORT', '8010')}/batch_compare"
-SEMANTIC_REESTR_URL = f"http://api:{os.getenv('API_PORT', '8000')}/reestr/semantic"
+SEMANTIC_REESTR_URL = f"http://api:{os.getenv('API_INTERNAL_PORT', '8000')}/reestr/semantic"
 
 TIMEOUT = 10
 DEFAULT_MAX_ROWS = 10
