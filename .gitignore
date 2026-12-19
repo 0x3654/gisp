@@ -42,3 +42,6 @@ services/semantic/model/
 # Documentation (ignore all except README.md)
 *.md
 !README.md
+
+# glibc stamp written by the ansible collation check (roles/gisp/tasks/pg_collation_check.yml)
+.pg_libc_version
