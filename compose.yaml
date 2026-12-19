@@ -1,7 +1,7 @@
 name: registry
 services:
   postgres_registry:
-    image: docker.io/pgvector/pgvector:pg16
+    image: docker.io/pgvector/pgvector:pg16-trixie
     container_name: gisp_pg
     shm_size: ${PG_SHM_SIZE:-2g}
     env_file: .env
